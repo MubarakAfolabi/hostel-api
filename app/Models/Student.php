@@ -15,4 +15,8 @@ class Student extends StringKeyModel
     {
         return $this->hasOne(Bed::class, 'student_id', 'student_id');
     }
+    public function applications()
+    {
+        return $this->hasMany(Application::class, 'student_id', 'student_id');
+    }
 }
